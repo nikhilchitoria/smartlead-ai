@@ -2,6 +2,9 @@
 
 A small demo app that simulates an AI-style lead scoring system. Built with Flask (backend) and plain HTML/CSS/JS (frontend). Designed for quick demonstration of lead prioritization and export workflow.
 
+## Demo Preview
+![SmartLead Dashboard Screenshot](assets/demo.png)
+
 ## Why this exists
 
 This project demonstrates how a small leadgen tool can prioritize business leads using transparent, rule-based scoring that mimics an ML/LLM evaluator. It's intentionally simple, auditable, and easy to extend to real APIs or an LLM later.
@@ -41,4 +44,5 @@ This project demonstrates how a small leadgen tool can prioritize business leads
     open http://127.0.0.1:5000/ (after running upper command)
 
 ## Author
+
     Built by **Nikhil** — demonstrating AI-style reasoning for business lead scoring.
