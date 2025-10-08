@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>SmartLead AI — Demo</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>SmartLead AI</h1>
+        <p class="sub">
+          Search leads, see AI-style scores, filter and export CSV
+        </p>
+      </header>
+
+      <section class="controls">
+        <input
+          id="searchInput"
+          placeholder="Enter keyword (e.g. AI, SaaS, ML, FinTech, Analytics)"
+        />
+        <button id="searchBtn">Search</button>
+
+        <label for="minScore">Min score:</label>
+        <select id="minScore">
+          <option value="0">All</option>
+          <option value="6">6+</option>
+          <option value="8">8+</option>
+        </select>
+
+        <button id="exportBtn">Export CSV</button>
+      </section>
+
+      <section id="topBox" class="top-box">
+        <h3>Top leads</h3>
+        <div id="topLeads"></div>
+      </section>
+
+      <section>
+        <table id="resultsTable">
+          <thead>
+            <tr>
+              <th>Company</th>
+              <th>Industry</th>
+              <th>Size</th>
+              <th>Score</th>
+              <th>Website</th>
+              <th>Reason</th>
+            </tr>
+          </thead>
+          <tbody id="resultsBody"></tbody>
+        </table>
+        <div id="noResults" class="muted">
+          No results yet. Try searching for "AI" or "SaaS".
+        </div>
+      </section>
+
+      <footer>
+        <small>Built for Caprae Capital handbook demo • Nikhil</small>
+      </footer>
+    </div>
+
+    <script src="/static/script.js"></script>
+  </body>
+</html>

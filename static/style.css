@@ -1,0 +1,145 @@
+:root {
+    --bg: #f7f9fb;
+    --card: #ffffff;
+    --accent: #1f6feb;
+    --muted: #6b7280;
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    font-family: Inter, Segoe UI, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: #0f1724;
+}
+
+.container {
+    max-width: 980px;
+    margin: 28px auto;
+    padding: 20px
+}
+
+header h1 {
+    margin: 0;
+    font-size: 26px
+}
+
+.sub {
+    color: var(--muted);
+    margin-top: 6px;
+    margin-bottom: 14px
+}
+
+.controls {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin: 16px 0;
+}
+
+.controls input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #e6e9ef;
+    border-radius: 6px
+}
+
+.controls button {
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: none;
+    background: var(--accent);
+    color: white;
+    cursor: pointer
+}
+
+.controls select {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #e6e9ef;
+    background: white
+}
+
+.top-box {
+    background: var(--card);
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    box-shadow: 0 3px 8px rgba(16, 24, 40, 0.04)
+}
+
+#topLeads {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap
+}
+
+.lead-pill {
+    padding: 8px 10px;
+    border-radius: 6px;
+    background: #f1f5f9;
+    border: 1px solid #e6eef9
+}
+
+.lead-name {
+    font-weight: 600
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--card);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(16, 24, 40, 0.06)
+}
+
+thead th {
+    background: #f8fafc;
+    padding: 10px;
+    text-align: left;
+    font-size: 13px;
+    color: var(--muted)
+}
+
+tbody td {
+    padding: 10px;
+    border-top: 1px solid #f1f5f9;
+    font-size: 14px
+}
+
+.score-chip {
+    display: inline-block;
+    padding: 6px 8px;
+    border-radius: 999px;
+    font-weight: 600
+}
+
+.score-high {
+    background: #dafbe6;
+    color: #065f46
+}
+
+.score-mid {
+    background: #fff7d6;
+    color: #92400e
+}
+
+.score-low {
+    background: #ffe7e7;
+    color: #7f1d1d
+}
+
+.muted {
+    color: var(--muted);
+    margin-top: 10px
+}
+
+footer {
+    margin-top: 16px;
+    color: var(--muted);
+    font-size: 13px
+}
